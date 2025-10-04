@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title> belajar html</title>
+  </head>
+  <body style="background-image:url(01.png);">
+    <h1> belajar html</h1>
+    <h1 style="text-decoration:underline">belajar html</h1>
+    <h2>paragaft</h2>
+    <a href="#penutup">halamn paling bawah</a>
+    <p>paragraft</p>
+    <p align="center">paragraft</p>
+    <p align="right">paragraft</p>
+    <p>Paragraft01</br>Paragraft02</p>
+    <pre>
+      Paragraft01
+          Paragraft02
+    </pre>
+    <p style="text-indent: 45px;">contoh paragraft menjorok ke depan</p>
+    <p style="color: #1306FF">paragraft</p>
+    <p style="color: #FFFFFF; background-color: #F20BFF">paragraft</p>
+    <p style="font-family: 'times new roman'">paragraft</p>
+    <p>Cara <b>teks tebal</b><i>teks miring</i><u>garis bawah</u><s>teks </s>coret teks berpangkat C<sub>2</sub>A<sup>2</sup><mark style="background-color:red">munggunakan stabilo</mark><b><u>tebal dan garis bawah</u></b></p>
+    <h2>list</h2>
+    <ol type='A'>
+      <li>list</li>
+      <li>list</li>
+      <li>list</li>
+    </ol>
+    <ul type='circle'>
+      <li>square</li>
+      <li>disc</li>
+      <li>none</li>
+      <li>circle</li>
+    </ul>
+    <dl>
+      <dt>kata</dt>
+      <dd>penjelasan</dd>
+    </dl>
+    <ol>
+      <li>list
+        <ul>
+          <li>list</li>
+          <li>list</li>
+          <li>list</li>
+        </ul>
+      </li>
+      <li>list
+        <ul>
+          <li>list</li>
+          <li>list</li>
+          <li>list</li>
+        </ul>
+      </li>
+    </ol>
+    <h2>table</h2>
+    <table border="1" cellpadding="10">
+      <tr>
+        <td bgcolor="yellow">kolom baris</td>
+        <td>kolom baris</td>
+      </tr>
+      <tr bgcolor="red">
+        <td>kolom baris</td>
+        <td>kolom baris</td>
+      </tr>
+    </table>
+    <h3>mengabungkan kolom</h3>
+    <table border="1" cellpadding="10">
+      <tr>
+        <th rowspan="2" bgcolor="yellow">rowspan</th>
+        <th colspan="2" bgcolor="red">colspan</th>
+      </tr>
+      <tr>
+        <td>kolom</td>
+        <td>kolom</td>
+      </tr>
+    </table>
+    <h3>meyisipkan gambar</h3>
+    <table border="1" cellpadding="10">
+      <tr>
+        <td rowspan="4">
+          <img src="02.png" width="200">
+        </td>
+      </tr>
+      <tr>
+        <td>kolom</td>
+        <td>kolom</td>
+      </tr>
+      <tr>
+        <td>kolom</td>
+        <td>kolom</td>
+      </tr>
+      <tr>
+        <td>kolom</td>
+        <td>kolom</td>
+      </tr>
+    </table>
+    <h2>memasukan link</h2>
+    <a href="uji coba.html">uji coba1</a>|
+    <a href="uji coba.html"target="_blank">uji coba2</a>|
+    <a href="uji coba.html"title="menuju halaman uji coba">uji coba3</a>|
+    <a href="#"onclick="alert('Hello world')">uji coba4</a>
+    <h3>link dengan gambar</h3>
+    <a href="uji coba.html"><img src="02.png" width="200px";height="100px";></a>
+    <h2>meyisipkan gambar</h2>
+    <img src="02.png"width="200px";height="100px";alt="Mahiru Shinna";>
+    <img src="02.png" style="width:160px;border: 3px solid red;">
+    <img src="02.png" style="width:160px;border-radius:10px;">
+    <img src="02.png" style="width:100px;height:50px;border-radius:100%;">
+    <figure>
+      <img src="02.png"width="200px";height="100px";alt="Mahiru Shinna">
+      <figcaption>Mahiru Shinna</figcaption>
+    </figure>
+    <h2>membuat from</h2>
+    <h3>contoh 1</h3>
+    <form action="login.php" method="POST">
+        <fieldset>
+        <legend>Login</legend>
+        <p>
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="username..." />
+        </p>
+        <p>
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="password..." />
+        </p>
+        <p>
+            <label><input type="checkbox" name="remember" value="remember" /> Remember me</label>
+        </p>
+        <p>
+            <input type="submit" name="submit" value="Login" />
+        </p>
+        </fieldset>
+    </form>
+    <h3>contoh 2</h3>
+    <from action="contact.php" method="post">
+      <fieldset>
+        <legend>regestrasi</legend>
+        <p>
+          <label>Nama</label>
+          <input type="text" name="Nama" placeholder="Nama">
+        </p>
+        <p>
+          <label>username</label>
+          <input type="text" name="Username" placeholder="Username">
+        </p>
+        <p>
+          <label>Email</label>
+          <input type="email" name="Email" placeholder="Email">
+        </p>
+        <p>
+          <label>password</label>
+          <input type="password" name="password" placeholder="password">
+        </p>
+        <p>
+          <label>Jenis Kelamin</label>
+          <input type="radio" name="Jenis Kelamin" value="Laki-Laki"/> Laki-Laki</label>
+          <input type="radio" name="Jemis Kelamin" value="Perempuan"/>
+          Perempuan</label>
+        </p>
+        <p>
+          <label>Agama</label>
+          <select name="Agama">
+            <option value="Islam">Islam</option>
+            <option value="Kirsten">Kristen</option>
+            <option value="Budha">Budha</option>
+            <option value="Hindu">Hindu</option>
+          </select>
+        </p>
+        <p>
+          <label>biografi</label>
+          <textarea name="biografi"></textarea>
+        </p>
+        <p>
+          <input type="submit" name="submit" value="DAFTAR"/>
+        </p>
+      </fieldset>
+    </from>
+    <h3>contoh 3</h3>
+    <from action="contact.php" method="post">
+      <fieldset>
+        <legend>From</legend>
+        <p>
+          <label>Alamat web:</label>
+          <input type="url" name="name" placeholder="Masukan alamt Web....">
+        </p>
+        <p>
+          <label>Tanggal lahir:</label>
+          <input type="date" name="tanggal">
+        </p>
+        <p>
+          <label>Umur:</label>
+          <input type="number" min="10" max="50" name="Umur">
+        </p>
+        <p>
+          <input type="submit" name="send" value="send">
+        </p>
+      </fieldset>
+    </from>
+    <h2>elemen semantik</h2>
+    <pre> 
+    article — untuk membuat elemen artikel
+    aside — untuk membuat elemen bagian samping;
+    details — untuk membuat elemen detail atau spoiler;
+    figcaption — untuk membuat teks caption pada figure;
+    figure — untuk membuat figur atau gambar pada artikel;
+    footer — untuk membuat elemen bagian kaki dari web;
+    header — untuk membuat kepala kop dari web;
+    main — untuk membuat elemen utama;
+    mark — untuk menandai teks;
+    nav — untuk membuat navigasi;
+    section — untuk membuat bagian artikel;
+    summary — untuk membuat ringkasan artikel atau isi spoiler;
+    time — untuk membuat elemen yang menyatakan waktu;</pre>
+    <h2>meyisipkan video</h2>
+    <video width="500px" height="500px" controls>
+      <source src="01.mp4" type="video/mp4"/>
+      browser tidak mendukung
+    </video>
+    <pre>
+      atribut pada video
+      autoplay	—	Agar video diputar otomatis
+      controls	—	Untuk mengaktifkan control video player
+      loop	—	Untuk memutar video terus menerus
+      muted	—	Untuk menonaktifkan audio
+      poster	Image Path	— Untuk menentukan gambar cover dari video
+      width & height	— angka	Untuk menentukan tinggi dan lebar video
+      playsinline	—	Untuk memutar video secara ‘inline’
+    </pre>
+    <h3>contoh </h3>
+    <video width="500px" height="500px" autoplay muted loop playsinline>
+      <source src="01.mp4" type="video/mp4">
+      browser tidak mendukung
+    </video>
+    <h2>subtitel pada video</h2>
+    <video width="500px" height="500px" controls>
+      <source src="01.mp4" type="video/mp4"/>
+      <track src="01.vtt" kind="subtitles" srclang="id" label="indonesia"/>
+    </video>
+    <h2>menapilkan video dari you tube</h2>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/w7htVOs8yyo?si=qwroLxmQlAPxguws" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+   <h2>menampilak audio</h2>
+   <audio controls>
+     <source src="01.mp3" type="audio/mpeg">
+     browser kamu tidak mendukung
+   </audio>
+   <h3>artibut pada audio</h3>
+   <pre>
+     autoplay
+     loop
+     muted
+     controls
+   </pre>
+    <hr />
+    <footer>
+      <div>&copy;belajar html by petani code</div>
+    </footer>
+    <h4 id="penutup">Tamat</h4>
+    <a href="#top">kembali ke atas</a>
+  </body>
+</html>
